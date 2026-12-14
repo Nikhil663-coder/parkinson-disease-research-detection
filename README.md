@@ -79,6 +79,7 @@ Parkinson_MRI_Project/
 │   └── comparison.py             # Consolidated CSV/Excel & comparison charts
 ├── results/                      # Per-split metrics, reports & consolidated_results.csv
 ├── checkpoints/                  # Saved best model weights per split
+├── notebooks/                    # Exploratory & preprocessing Jupyter notebooks
 ├── plots/                        # Cross-experiment comparison figures
 ├── app.py                        # Streamlit interactive dashboard & live MRI predictor
 ├── predict.py                    # Single-image inference module
