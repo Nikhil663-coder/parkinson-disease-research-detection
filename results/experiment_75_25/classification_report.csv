@@ -1,0 +1,6 @@
+Class,Precision,Recall,F1-Score,Support
+AD,0.895,0.9587,0.9258,800
+CONTROL,0.9098,0.8079,0.8558,911
+PD,0.7059,0.8361,0.7655,244
+Macro Average,0.8369,0.8676,0.849,1955
+Weighted Average,0.8783,0.8731,0.8732,1955

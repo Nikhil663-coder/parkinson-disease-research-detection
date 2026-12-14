@@ -1,0 +1,18 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Large datasets & archives (excluded due to GitHub 100 MB limit)
+data/
+*.zip
+*.npz
+
+# Environment & IDE files
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+*.log

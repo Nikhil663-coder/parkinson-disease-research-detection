@@ -1,0 +1,45 @@
+{
+  "ratio": "85:15",
+  "test_samples": 1177,
+  "accuracy": 0.8717,
+  "macro_precision": 0.8309,
+  "macro_recall": 0.8547,
+  "macro_f1": 0.841,
+  "weighted_precision": 0.8751,
+  "weighted_recall": 0.8717,
+  "weighted_f1": 0.872,
+  "pd_binary_accuracy": 0.9295,
+  "pd_precision": 0.6886,
+  "pd_recall": 0.7877,
+  "pd_f1": 0.7348,
+  "pd_binary_counts": {
+    "TN": 979,
+    "FP": 52,
+    "FN": 31,
+    "TP": 115
+  },
+  "per_class": [
+    {
+      "Class": "AD",
+      "Precision": 0.9087,
+      "Recall": 0.9542,
+      "F1-Score": 0.9309,
+      "Support": 480
+    },
+    {
+      "Class": "CONTROL",
+      "Precision": 0.8953,
+      "Recall": 0.8221,
+      "F1-Score": 0.8571,
+      "Support": 551
+    },
+    {
+      "Class": "PD",
+      "Precision": 0.6886,
+      "Recall": 0.7877,
+      "F1-Score": 0.7348,
+      "Support": 146
+    }
+  ],
+  "sklearn_text_report": "              precision    recall  f1-score   support\n\n          AD     0.9087    0.9542    0.9309       480\n     CONTROL     0.8953    0.8221    0.8571       551\n          PD     0.6886    0.7877    0.7348       146\n\n    accuracy                         0.8717      1177\n   macro avg     0.8309    0.8547    0.8410      1177\nweighted avg     0.8751    0.8717    0.8720      1177\n"
+}
